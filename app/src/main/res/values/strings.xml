@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">AriModifGarage</string>
+    <string name="hint_nama">Nama Pelanggan</string>
+    <string name="hint_email">Email</string>
+    <string name="label_service">Service</string>
+    <string name="label_modifikasi">Modifikasi</string>
+    <string name="label_cuci">Cuci Salju</string>
+    <string name="label_cek_rem">Cek Rem</string>
+    <string name="btn_submit">Kirim Booking</string>
+    <string name="desc_logo">Logo Garage</string>
+    <string name="error_nama">Isi nama dulu ya!</string>
+    <string name="error_email">Email harus pakai @</string>
+    <string name="msg_data_siap">Data Siap!</string>
+    <string name="title_result">Detail Booking</string>
+    <string name="btn_back">Kembali</string>
+    <string-array name="jam_layanan">
+        <item>09:00 WIB</item>
+        <item>13:00 WIB</item>
+        <item>16:00 WIB</item>
+    </string-array>
+</resources>
